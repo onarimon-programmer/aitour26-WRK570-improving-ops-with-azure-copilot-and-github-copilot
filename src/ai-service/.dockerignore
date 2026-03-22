@@ -1,1 +1,14 @@
 .env
+.env.*
+.git
+.gitignore
+.venv
+.vscode
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+Dockerfile
+README.md
+test-ai-service.http
+tests
